@@ -1,0 +1,21 @@
+{
+  "_attribution": "Constructed and Owned by Vecêstá.co | CharAccon",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CharAccon Glossary Term",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "term", "definition", "attribution"
+  ],
+  "properties": {
+    "term": { "type": "string" },
+    "definition": { "type": "string" },
+    "examples": { "type": "array", "items": { "type": "string" } },
+    "related_terms": { "type": "array", "items": { "type": "string" } },
+    "jurisdiction": { "type": "string" },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

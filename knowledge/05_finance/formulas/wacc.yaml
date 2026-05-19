@@ -1,0 +1,19 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+id: FIN_FORMULA_003
+name: "Weighted Average Cost of Capital (WACC)"
+domain: "corporate_finance"
+formula_latex: "WACC = \\left( \\frac{E}{V} \\times Re \\right) + \\left( \\frac{D}{V} \\times Rd \\times (1 - Tc) \\right)"
+formula_plain: "(Weight of Equity * Cost of Equity) + (Weight of Debt * Cost of Debt * (1 - Tax Rate))"
+variables:
+  E: "Market value of the firm's equity"
+  D: "Market value of the firm's debt"
+  V: "E + D = Total market value of the firm's financing"
+  Re: "Cost of equity"
+  Rd: "Cost of debt"
+  Tc: "Corporate tax rate"
+worked_example:
+  facts: "A company has $60m equity (cost 10%), $40m debt (cost 5%). Tax rate is 20%."
+  solution: "WACC = (60/100 * 10%) + (40/100 * 5% * (1 - 0.20)) = 6% + 1.6% = 7.6%"
+caution_notes: "Assumes capital structure remains constant. Market values should be used, not book values."
+attribution: "Constructed and Owned by Vecêstá.co"

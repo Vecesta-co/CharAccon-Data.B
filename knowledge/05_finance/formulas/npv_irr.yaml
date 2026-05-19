@@ -1,0 +1,43 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+id: FIN_FORMULA_001
+name: "Net Present Value (NPV)"
+domain: "capital_budgeting"
+formula_latex: "NPV = \\sum_{t=1}^{n} \\frac{CF_t}{(1+r)^t} - C_0"
+formula_plain: "Sum of Present Values of future Cash Flows minus Initial Investment"
+variables:
+  CF_t: "Net cash inflow during a single period t"
+  r: "Discount rate or return that could be earned in alternative investments"
+  t: "Number of time periods"
+  C_0: "Total initial investment costs"
+decision_rule:
+  accept_if: "NPV > 0"
+  reject_if: "NPV < 0"
+  indifferent_if: "NPV = 0"
+caution_notes: "Highly sensitive to the discount rate chosen. Reinvestment assumption may be unrealistic."
+python_implementation: |
+  def calculate_npv(initial_investment, cash_flows, discount_rate):
+      npv = -initial_investment
+      for t, cf in enumerate(cash_flows, 1):
+          npv += cf / (1 + discount_rate)**t
+      return npv
+attribution: "Constructed and Owned by Vecêstá.co"
+---
+id: FIN_FORMULA_002
+name: "Internal Rate of Return (IRR)"
+domain: "capital_budgeting"
+formula_latex: "0 = \\sum_{t=1}^{n} \\frac{CF_t}{(1+IRR)^t} - C_0"
+formula_plain: "The discount rate that makes the NPV of all cash flows equal to zero"
+variables:
+  CF_t: "Net cash inflow during a single period t"
+  C_0: "Total initial investment costs"
+  t: "Number of time periods"
+decision_rule:
+  accept_if: "IRR > Cost of Capital"
+  reject_if: "IRR < Cost of Capital"
+python_implementation: |
+  import numpy_financial as npf
+  def calculate_irr(initial_investment, cash_flows):
+      return npf.irr([-initial_investment] + cash_flows)
+caution_notes: "Multiple IRRs can exist for non-normal cash flows (alternating positive and negative cash flows)."
+attribution: "Constructed and Owned by Vecêstá.co"

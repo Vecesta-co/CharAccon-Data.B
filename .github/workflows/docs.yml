@@ -1,0 +1,34 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+name: Build and Deploy Docs
+
+on:
+  push:
+    branches: [ "main" ]
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.12'
+          
+      - name: Install dependencies
+        run: |
+          pip install mkdocs-material
+          
+      - name: Generate Indexes
+        run: |
+          python scripts/generate_indexes.py
+          
+      - name: Deploy to GitHub Pages
+        run: |
+          echo "Deploying documentation for CharAccon - Constructed and Owned by Vecêstá.co"
+          # mkdocs gh-deploy --force

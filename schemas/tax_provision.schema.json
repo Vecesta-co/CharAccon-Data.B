@@ -1,0 +1,41 @@
+{
+  "_attribution": "Constructed and Owned by Vecêstá.co | CharAccon",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CharAccon Tax Provision Entry",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id", "section", "act", "jurisdiction", "title",
+    "summary", "conditions", "rates_or_limits", "attribution"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "section": { "type": "string" },
+    "act": { "type": "string" },
+    "jurisdiction": { "type": "string", "enum": ["india", "us", "uk", "eu", "global"] },
+    "title": { "type": "string" },
+    "summary": { "type": "string", "maxLength": 2000 },
+    "conditions": { "type": "array", "items": { "type": "string" } },
+    "exceptions": { "type": "array", "items": { "type": "string" } },
+    "rates_or_limits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": { "type": "string" },
+          "amount_or_rate": { "type": "string" },
+          "effective_from": { "type": "string", "format": "date" },
+          "effective_to": { "type": ["string", "null"], "format": "date" }
+        }
+      }
+    },
+    "related_sections": { "type": "array", "items": { "type": "string" } },
+    "key_case_laws": { "type": "array", "items": { "type": "string" } },
+    "last_amended": { "type": "string", "format": "date" },
+    "practical_note": { "type": "string" },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+id: AUD_CHK_GC_001
+title: "Going Concern Assessment Checklist"
+domain: auditing
+attribution: "Constructed and Owned by Vecêstá.co"
+
+items:
+  - item: "Review management's assessment of going concern for at least 12 months from the reporting date."
+    rationale: "ISA 570 requires the auditor to evaluate management's assessment."
+    response_options: ["Yes", "No", "N/A"]
+    isa_reference: "ISA 570 Para 12"
+
+  - item: "Identify if the entity has negative net assets or working capital."
+    rationale: "Financial indicator of going concern issues."
+    response_options: ["Yes", "No"]
+    isa_reference: "ISA 570 Appendix"
+
+  - item: "Check if fixed-term borrowings are approaching maturity without realistic prospects of renewal."
+    rationale: "Liquidity risk indicator."
+    response_options: ["Yes", "No"]
+    isa_reference: "ISA 570 Appendix"
+
+  - item: "Review cash flow forecasts for the assessment period."
+    rationale: "To verify if the entity has sufficient liquidity."
+    response_options: ["Satisfactory", "Unsatisfactory"]
+    isa_reference: "ISA 570 Para 16"
+
+  - item: "Assess the reliability of the underlying data used in the cash flow forecast."
+    rationale: "Forecasts are only as good as the data they are built on."
+    response_options: ["Verified", "Not Verified"]
+    isa_reference: "ISA 570 Para 16(c)"
+
+  - item: "Evaluate management's plans for future actions (e.g., asset sales, borrowing, restructuring)."
+    rationale: "Mitigating factors for going concern risks."
+    response_options: ["Feasible", "Not Feasible"]
+    isa_reference: "ISA 570 Para 16(b)"
+
+  - item: "Confirm existence of bank support letters or parent company guarantees."
+    rationale: "External evidence of financial support."
+    response_options: ["Confirmed", "Not Confirmed"]
+    isa_reference: "ISA 570 Para 16(e)"
+
+  - item: "Analyze recent interim financial statements."
+    rationale: "To identify trends post-year-end."
+    response_options: ["Reviewed", "N/A"]
+    isa_reference: "ISA 570 Para 16(a)"
+
+  - item: "Check for defaults on loan or similar agreements."
+    rationale: "Indicates severe financial distress."
+    response_options: ["Yes", "No"]
+    isa_reference: "ISA 570 Appendix"
+
+  - item: "Check for loss of major market, key customer(s), franchise, or license."
+    rationale: "Operating indicator of going concern issues."
+    response_options: ["Yes", "No"]
+    isa_reference: "ISA 570 Appendix"
+
+  - item: "Review minutes of meetings of TCWG for references to financial difficulties."
+    rationale: "Internal communication regarding risks."
+    response_options: ["Reviewed", "No mentions"]
+    isa_reference: "ISA 570 Para 16"
+
+  - item: "Inquire of legal counsel regarding litigation and claims."
+    rationale: "Contingent liabilities could impact going concern."
+    response_options: ["Inquired", "N/A"]
+    isa_reference: "ISA 570 Para 16"
+
+  - item: "Assess if the entity is in compliance with capital or other statutory requirements."
+    rationale: "Regulatory risk."
+    response_options: ["In compliance", "Non-compliant"]
+    isa_reference: "ISA 570 Appendix"
+
+  - item: "Determine if there is a material uncertainty related to going concern."
+    rationale: "Triggers specific reporting requirements."
+    response_options: ["Yes", "No"]
+    isa_reference: "ISA 570 Para 18"
+
+  - item: "Evaluate if disclosures in the financial statements regarding going concern are adequate."
+    rationale: "Transparency for users."
+    response_options: ["Adequate", "Inadequate"]
+    isa_reference: "ISA 570 Para 19"
+
+  - item: "Consider the impact of the going concern assessment on the audit opinion."
+    rationale: "Final reporting decision."
+    response_options: ["Unmodified", "Modified"]
+    isa_reference: "ISA 570 Para 21"
+
+  - item: "Obtain written representations from management regarding their plans."
+    rationale: "Formal record of management's intent."
+    response_options: ["Obtained", "Not Obtained"]
+    isa_reference: "ISA 580"
+
+  - item: "Assess the impact of post-balance sheet events on going concern."
+    rationale: "ISA 560 requirement."
+    response_options: ["Assessed", "N/A"]
+    isa_reference: "ISA 560"
+
+  - item: "Review the entity's ability to pay debts as they fall due."
+    rationale: "Core test of insolvency."
+    response_options: ["Yes", "No"]
+    isa_reference: "Section 123 UK Companies Act 1986 (Reference)"
+
+  - item: "Communicate significant findings regarding going concern to TCWG."
+    rationale: "ISA 260 requirement."
+    response_options: ["Communicated", "N/A"]
+    isa_reference: "ISA 260"

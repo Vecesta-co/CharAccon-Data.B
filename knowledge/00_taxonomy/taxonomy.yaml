@@ -1,0 +1,51 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+taxonomy:
+  - domain: accounting_standards
+    code: "01"
+    subdomains:
+      - name: ifrs
+        description: International Financial Reporting Standards
+      - name: us_gaap
+        description: US Generally Accepted Accounting Principles
+      - name: ind_as
+        description: Indian Accounting Standards
+      - name: uk_frs
+        description: UK Financial Reporting Standards
+  - domain: taxation
+    code: "02"
+    subdomains:
+      - name: india
+        categories: [income_tax, gst, customs]
+      - name: us
+        categories: [federal, state]
+      - name: uk
+        categories: [income_tax, corporation_tax, vat]
+      - name: eu
+        categories: [vat, pillar_two]
+  - domain: auditing
+    code: "03"
+    subdomains:
+      - name: international_standards
+        description: ISAs and ISQMs
+      - name: checklists
+        description: Process and compliance checklists
+      - name: audit_reports
+        description: Templates for auditor opinions
+  - domain: corporate_law
+    code: "04"
+    subdomains: [india, uk, us]
+  - domain: financial_management
+    code: "05"
+    subdomains: [capital_budgeting, valuation, ratio_analysis]
+  - domain: ethics
+    code: "06"
+    subdomains: [iesba, icai, aicpa, acca]
+  - domain: information_technology
+    code: "07"
+    subdomains: [it_audit, systems_controls, data_analytics]
+  - domain: case_laws
+    code: "08"
+    subdomains: [india, us, uk]
+
+attribution: "Constructed and Owned by Vecêstá.co"

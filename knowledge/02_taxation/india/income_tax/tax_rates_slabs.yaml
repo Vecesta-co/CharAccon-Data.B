@@ -1,0 +1,63 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+assessment_year: "2025-26"
+previous_year: "2024-25"
+
+individual_tax_slabs:
+  new_regime_115BAC:
+    description: "Default regime for Individuals, HUF, AOP, BOI"
+    slabs:
+      - range: "0 - 3,00,000"
+        rate: 0
+      - range: "3,00,001 - 6,00,000"
+        rate: 5
+      - range: "6,00,001 - 9,00,000"
+        rate: 10
+      - range: "9,00,001 - 12,00,000"
+        rate: 15
+      - range: "12,00,001 - 15,00,000"
+        rate: 20
+      - range: "Above 15,00,000"
+        rate: 30
+    rebate_87A: "Up to ₹25,000 if total income <= ₹7,00,000"
+
+  old_regime:
+    slabs:
+      - range: "0 - 2,50,000"
+        rate: 0
+      - range: "2,50,001 - 5,00,000"
+        rate: 5
+      - range: "5,00,001 - 10,00,000"
+        rate: 20
+      - range: "Above 10,00,000"
+        rate: 30
+    rebate_87A: "Up to ₹12,500 if total income <= ₹5,00,000"
+
+surcharge_rates:
+  - income_range: "50L - 1Cr"
+    rate: 10
+  - income_range: "1Cr - 2Cr"
+    rate: 15
+  - income_range: "Above 2Cr"
+    rate: 25 # (For New Regime and specified incomes)
+
+cess:
+  name: "Health and Education Cess"
+  rate: 4
+
+corporate_tax:
+  domestic_company:
+    base_rate: 30
+    reduced_rate_115BAA: 22
+    reduced_rate_115BAB: 15 # New manufacturing units
+  foreign_company:
+    base_rate: 40
+
+firm_and_llp:
+  base_rate: 30
+
+amt_rate: 18.5
+mat_rate: 15
+
+effective_date: "2024-04-01"
+attribution: "Constructed and Owned by Vecêstá.co"

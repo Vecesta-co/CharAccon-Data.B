@@ -1,0 +1,1120 @@
+C H A R A C C O N
+The World's Accounting Knowledge, Free and Open.
+Constructed and Owned by Vecêstá.co
+████████████████████████████████████████████████████████████
+VISION & GAP ANALYSIS
+🔬 The Current Landscape — A Deliberately Broken Ecosystem
+The global CA knowledge ecosystem is, by design, a fragmented, paywalled, and AI-hostile archipelago of information silos. Understanding why requires mapping the full terrain:
+
+The Proprietary Fortress Layer:
+
+21
+ Access to AI-enhanced tax intelligence is tied to Thomson Reuters subscriptions, which carry significant cost for smaller firms, and the tools are primarily designed for legal professionals and larger enterprise environments. 
+21
+ Wolters Kluwer's CCH AnswerConnect is a tax and accounting research platform with AI-assisted features integrated into its established CCH database infrastructure, supporting tax research across federal and state legislation with an AI layer designed to surface relevant guidance faster. The critical reality: these systems are not designed to share knowledge — they are designed to monetize its scarcity. 
+24
+ Bloomberg BNA, CCH IntelliConnect, HeinOnline, and Thomson Reuters Checkpoint provide expensive, sophisticated, and specialized products for practitioners in areas such as taxation. 
+21
+ The best AI tax assistant in 2026 is a RAG-based system that retrieves citation-backed answers from a verified tax document library — with TaxWorld's deployment demonstrating 97.5% resolution across 189,351 queries at 98% accuracy in production. The shocking implication: **the quality of any AI CA assistant is entirely bounded by the quality and completeness of the underlying knowledge base.** 
+21
+ The quality of the AI tax assistant depends entirely on the quality and completeness of the knowledge base the firm provides — firms must invest time in curating their document library to achieve optimal results. There is no open, free, curated, machine-ready library. CharAccon will be that library.
+The Fragmentation Problem: CA knowledge exists across hundreds of disconnected sources: ICAI PDFs (India), ACCA learning materials (UK/Global), AICPA/CPA resources (US), IASB/IFRS Foundation publications, FASB codifications, ISA publications from IAASB, jurisdiction-specific tax acts, and thousands of court rulings. 
+28
+Much of the work that tax professionals conduct on a daily basis is not available in the public domain — the knowledge and experience that a human gains from daily interactions and consultations is not available in the form of data used to train Large Language Models. None of it is unified. None of it is versioned. None of it is structured for machines.
+
+The AI-Unreadable Format Crisis: Existing machine-readable efforts in accounting are narrow and technical. 
+13
+Around 15 years ago, some authorities started requesting that financial reports be submitted in a machine-readable format, with the standard commonly adopted being XBRL (eXtensible Business Reporting Language), where each piece of data is submitted with dimensions such as assets, company name, and fiscal year. XBRL handles financial reporting data — the numbers. It does not handle the knowledge framework — the principles, interpretations, case laws, tax provisions, audit checklists, and ethical guidelines that a CA needs to give advice. 
+17
+The IASB focus means an official IFRS Chart of Accounts does not exist, nor will ever exist. If the issuing body itself cannot publish a structured, unified, machine-readable version of its own standards — the gap is institutional, not just technical.
+
+The Incompleteness of ICAI/Official Materials:
+
+32
+ The Institute of Chartered Accountants of India (ICAI) is the apex body governing the CA curriculum in India, with thousands of students each year relying on official ICAI study material meticulously designed to align with examination pattern, syllabus updates, and competency requirements. 
+32
+ ICAI study material is more than just textbooks — it includes comprehensive modules, practice questions, MCQs, and case studies to ensure conceptual clarity and practical application. However, this material is: (a) exam-oriented, not practitioner-oriented; (b) available as PDFs, not structured data; (c) India-specific and non-interoperable with global standards; (d) not versioned or change-tracked; and (e) completely inaccessible to LLMs in any structured form. 
+28
+ Incomplete records and outdated data can significantly impair an AI model's ability to draw accurate conclusions or make sound recommendations — and tax regulations are considered one of the only regulations that may be subject to amendments multiple times in a financial year.
+The AI Tool Dependency Trap:
+
+36
+ Leading CPA AI assistants like UAsk are not generic chatbots — they are trained exclusively on proprietary expert-written study materials, ensuring answers are accurate and aligned with AICPA CPA Exam Blueprints. This means every AI CA tool in the market is only as good as the private data it sits on — and none of that data is shared, open, or community-maintained. Every developer building an AI CA tool must solve the knowledge problem from scratch, from proprietary sources, at enormous cost.
+🕳️ The Seven Fatal Gaps CharAccon Fills
+Fatal Gap	Evidence	CharAccon's Answer
+Fragmentation	Knowledge spread across ICAI, IFRS.org, IRS.gov, HMRC, IAASB — all PDFs, no links	Single, cross-referenced, unified repository
+Proprietary Lock-in	CCH, Thomson Reuters, LexisNexis cost thousands/year per seat	Zero-cost, MIT-licensed, public GitHub
+AI-Hostile Format	PDFs, HTML pages, paywalled portals — no JSON/YAML/Markdown structure	First-class machine-readable formats with JSON schemas
+No Versioning	Tax laws change multiple times per year with no tracked history	Full Git history; every amendment is a commit
+Jurisdiction Siloing	India-only tools, US-only tools, no cross-jurisdictional synthesis	Universal core + jurisdiction subfolders with cross-references
+No Real-World Case Studies	Academic case studies exist but not in machine-readable, structured form	Structured case law files with fact/issue/ratio/decision schema
+No Community Layer	Proprietary databases are closed; open sources are unstructured and unmaintained	CONTRIBUTING.md, JSON schemas, PR workflows for professionals
+🏛️ Why No Corporation Has Built This
+The business model of every major accounting intelligence firm — Thomson Reuters Checkpoint, Wolters Kluwer CCH, Bloomberg Tax, LexisNexis — is predicated on information asymmetry as a revenue moat. 
+21
+Enterprise platforms like Thomson Reuters CoCounsel and Bloomberg Tax carry premium subscription pricing suited to large firms. 
+29
+These tools are heavily reliant on proprietary data, which may limit external source integration, and costs may be prohibitive for smaller firms.
+
+Their business model requires that accounting knowledge remain:
+
+Scattered — so users need aggregation services
+Expensive — so switching costs remain high
+Proprietary — so competitive moats are preserved
+AI-locked — 
+21
+for firms in the Thomson Reuters or Wolters Kluwer ecosystem, CoCounsel or CCH AI features only add value if you are already paying for those databases
+A free, open, community-maintained, AI-ready knowledge vault destroys this model entirely. It is a Wikipedia for chartered accountancy — and the accounting information industry will resist it for precisely the same reasons that encyclopedia companies resisted Wikipedia. Only an independent builder — Vecêstá.co — can build it.
+
+TARGET AUDIENCE
+🎯 The Five Evangelist Tribes
+Tribe 1: CA Students & Examinees (India, UK, US, Global)
+
+32
+ For students aiming to clear Foundation, Intermediate, and Final levels, reliance on ICAI material has been a proven strategy — most toppers and rank holders attribute their success primarily to studying ICAI resources diligently. But ICAI material is exam-focused, not practice-focused, and not machine-searchable. CharAccon gives CA students the first truly searchable, cross-referenced, version-tracked knowledge vault that covers both exam content *and* real-world application. There are approximately 900,000 registered CA students in India alone (ICAI data), plus hundreds of thousands of ACCA, CPA, and CMA candidates globally. They are the fuel of the initial GitHub star count.
+Their evangelism trigger: The first time a student finds a landmark case ruling, a tax provision explanation, and a worked formula all cross-linked in one place in under 10 seconds — they tell every student they know.
+
+Tribe 2: Developers Building AI Accounting Tools
+
+21
+ AI tax assistant platforms are platforms rather than pre-built products — the quality of the AI assistant depends on the quality and completeness of the knowledge base the firm provides, and firms must invest time in curating their document library to achieve optimal results. Every AI developer building a CA assistant, tax chatbot, or audit automation tool faces the same foundational problem: there is no free, structured, reliable knowledge corpus to build on. CharAccon solves this permanently. Every AI tool that uses CharAccon becomes a distributor of Vecêstá.co's brand.
+Their evangelism trigger: pip install characccon-py in their requirements.txt. Every repo that depends on CharAccon is an attribution node.
+
+Tribe 3: Small Business Owners & Individuals The global middle class cannot afford the equivalent of a CA consultation for every financial decision. A small business owner in Mumbai, Lagos, Birmingham, or Manila who needs to understand GST implications, tax deduction eligibility, or lease accounting treatment under Ind AS 116 has effectively zero access to accurate, free, professional-grade guidance. CharAccon — consumed by an LLM — changes this permanently.
+
+Their evangelism trigger: "I asked my AI and it gave me a section-wise explanation of the Income Tax Act with the exact provision number. For free." Word of mouth is explosive in small business communities.
+
+Tribe 4: Educators, Professors & Researchers Universities teaching accounting, finance, and law lack a unified, citable, version-controlled reference layer. CharAccon provides the first open academic resource that can be cited in syllabi, research papers, and textbooks. 
+32
+ICAI has introduced a new scheme to focus on competency-based learning and analytical problem-solving, emphasizing application over rote memorization and aligning study material with practical scenarios. CharAccon supports exactly this shift — from memorization to structured, retrievable, applicable knowledge.
+
+Their evangelism trigger: A professor assigns CharAccon as the supplementary reference resource for their Advanced Taxation course. The course gets recommended. The repository gets cited.
+
+Tribe 5: Practising CAs and Audit Firms (Especially Small/Mid-Tier)
+
+21
+ Access to Thomson Reuters tools carries significant cost for smaller firms, and these are primarily designed for large enterprise environments. Solo practitioners and small CA firms cannot afford enterprise databases but need authoritative reference. CharAccon delivers the knowledge layer; they deliver the judgment and relationship. CharAccon doesn't threaten them — it arms them.
+Their evangelism trigger: A small-town CA uses CharAccon to instantly pull up ISA 705 requirements for a modified audit opinion — something that would previously require either Thomson Reuters or a physical reference book. They tell their professional network.
+
+THE REPOSITORY IDEA — CharAccon
+"The world's accounting knowledge, free and open."
+One-Line Description: CharAccon is a comprehensive, structured, version-controlled, machine-readable knowledge base for the entire chartered accountancy profession — built to power the next generation of AI financial assistants, democratize access to professional-grade accounting knowledge, and become the Wikipedia of global CA practice.
+
+Core Functionality:
+
+A full, hierarchical taxonomy of CA knowledge across 8 master domains
+Structured Markdown files for every standard, law, provision, and guideline
+JSON/YAML data files for machine-consumable tax rates, formula variables, and procedure steps
+JSON schemas for every content type (case law, standard, tax provision, formula)
+Landmark case laws in a fact/issue/ratio/decision/significance structure
+Audit checklists and manuals in checklist-ready formats
+Multi-jurisdiction support with a universal core and jurisdiction-specific folders
+A Python library (characccon) for loading CharAccon knowledge into any LLM application
+Full changelog tracking every legal amendment as a dated Git commit
+A community contribution pipeline with validation scripts and reviewer guides
+The Uncompeteable Moat:
+
+First-mover on open CA knowledge — No comparable repository exists anywhere on GitHub
+AI-native architecture — Every file designed for RAG ingestion, fine-tuning corpus generation, and structured LLM prompting
+Jurisdiction breadth — India, US, UK, EU, and global frameworks in a single, cross-linked repository
+Community compounding — Every CA professional who contributes multiplies the value; proprietary databases cannot leverage this
+Attribution infrastructure — Every AI tool built on CharAccon carries Vecêstá.co's fingerprint
+Attribution (mandatory in every file):
+
+text
+
+<!-- Constructed and Owned by Vecêstá.co | CharAccon -->
+or for Python/YAML:
+
+text
+
+# Constructed and Owned by Vecêstá.co | CharAccon
+HIGH-LEVEL STRUCTURE & FORMATS
+📁 Complete Repository Directory Architecture
+text
+
+characccon/
+│
+├── README.md                          # Master vision, navigation, attribution
+├── LICENSE                            # MIT with attribution clause
+├── ATTRIBUTION.md                     # Global attribution file
+├── CONTRIBUTING.md                    # How to contribute
+├── CHANGELOG.md                       # All legal/standard amendments tracked
+├── CODE_OF_CONDUCT.md
+├── pyproject.toml                     # Python library packaging
+│
+├── schemas/                           # JSON Schema definitions
+│   ├── standard.schema.json           # Schema for accounting standards
+│   ├── tax_provision.schema.json      # Schema for tax law sections
+│   ├── case_law.schema.json           # Schema for landmark cases
+│   ├── formula.schema.json            # Schema for accounting formulas
+│   ├── checklist.schema.json          # Schema for audit checklists
+│   ├── glossary_term.schema.json      # Schema for glossary entries
+│   └── README.md
+│
+├── knowledge/
+│   │
+│   ├── 00_taxonomy/                   # The master CA knowledge map
+│   │   ├── index.md                   # Full taxonomy overview
+│   │   ├── taxonomy.yaml              # Machine-readable topic hierarchy
+│   │   └── domain_map.json            # JSON graph of all topic relationships
+│   │
+│   ├── 01_accounting_standards/
+│   │   ├── index.md                   # Overview of all standards frameworks
+│   │   ├── ifrs/
+│   │   │   ├── index.md               # IFRS overview, adoption map
+│   │   │   ├── conceptual_framework.md
+│   │   │   ├── ifrs1_first_time_adoption.md
+│   │   │   ├── ifrs2_share_based_payment.md
+│   │   │   ├── ifrs3_business_combinations.md
+│   │   │   ├── ifrs4_insurance_contracts.md
+│   │   │   ├── ifrs5_non_current_assets.md
+│   │   │   ├── ifrs6_exploration.md
+│   │   │   ├── ifrs7_financial_instruments_disclosures.md
+│   │   │   ├── ifrs8_operating_segments.md
+│   │   │   ├── ifrs9_financial_instruments.md
+│   │   │   ├── ifrs10_consolidated_financial_statements.md
+│   │   │   ├── ifrs11_joint_arrangements.md
+│   │   │   ├── ifrs12_disclosure_interests.md
+│   │   │   ├── ifrs13_fair_value.md
+│   │   │   ├── ifrs14_regulatory_deferral.md
+│   │   │   ├── ifrs15_revenue.md
+│   │   │   ├── ifrs16_leases.md
+│   │   │   ├── ifrs17_insurance_contracts.md
+│   │   │   ├── ias1_presentation.md
+│   │   │   ├── ias2_inventories.md
+│   │   │   ├── ias7_statement_of_cash_flows.md
+│   │   │   ├── ias8_accounting_policies.md
+│   │   │   ├── ias10_events_after_reporting_period.md
+│   │   │   ├── ias12_income_taxes.md
+│   │   │   ├── ias16_property_plant_equipment.md
+│   │   │   ├── ias17_leases_superseded.md
+│   │   │   ├── ias19_employee_benefits.md
+│   │   │   ├── ias20_government_grants.md
+│   │   │   ├── ias21_foreign_exchange.md
+│   │   │   ├── ias23_borrowing_costs.md
+│   │   │   ├── ias24_related_party.md
+│   │   │   ├── ias26_retirement_benefit_plans.md
+│   │   │   ├── ias27_separate_financial_statements.md
+│   │   │   ├── ias28_associates.md
+│   │   │   ├── ias29_hyperinflation.md
+│   │   │   ├── ias32_financial_instruments_presentation.md
+│   │   │   ├── ias33_earnings_per_share.md
+│   │   │   ├── ias34_interim_financial_reporting.md
+│   │   │   ├── ias36_impairment_of_assets.md
+│   │   │   ├── ias37_provisions.md
+│   │   │   ├── ias38_intangible_assets.md
+│   │   │   ├── ias40_investment_property.md
+│   │   │   ├── ias41_agriculture.md
+│   │   │   └── ifrs_vs_gaap_comparison.md
+│   │   │
+│   │   ├── us_gaap/
+│   │   │   ├── index.md
+│   │   │   ├── conceptual_framework.md
+│   │   │   ├── asc_105_basis_for_conclusions.md
+│   │   │   ├── asc_205_presentation.md
+│   │   │   ├── asc_210_balance_sheet.md
+│   │   │   ├── asc_220_comprehensive_income.md
+│   │   │   ├── asc_230_cash_flows.md
+│   │   │   ├── asc_250_accounting_changes.md
+│   │   │   ├── asc_260_earnings_per_share.md
+│   │   │   ├── asc_270_interim_reporting.md
+│   │   │   ├── asc_275_risks_uncertainties.md
+│   │   │   ├── asc_280_segment_reporting.md
+│   │   │   ├── asc_310_receivables.md
+│   │   │   ├── asc_320_investments_debt.md
+│   │   │   ├── asc_323_equity_method.md
+│   │   │   ├── asc_326_credit_losses.md
+│   │   │   ├── asc_330_inventory.md
+│   │   │   ├── asc_340_deferred_costs.md
+│   │   │   ├── asc_350_intangibles_goodwill.md
+│   │   │   ├── asc_360_property_plant.md
+│   │   │   ├── asc_405_liabilities.md
+│   │   │   ├── asc_420_exit_disposal.md
+│   │   │   ├── asc_450_contingencies.md
+│   │   │   ├── asc_460_guarantees.md
+│   │   │   ├── asc_470_debt.md
+│   │   │   ├── asc_480_financial_instruments_liabilities.md
+│   │   │   ├── asc_505_equity.md
+│   │   │   ├── asc_606_revenue.md
+│   │   │   ├── asc_610_gains_losses.md
+│   │   │   ├── asc_715_compensation_retirement.md
+│   │   │   ├── asc_718_share_based_compensation.md
+│   │   │   ├── asc_730_research_development.md
+│   │   │   ├── asc_740_income_taxes.md
+│   │   │   ├── asc_805_business_combinations.md
+│   │   │   ├── asc_810_consolidation.md
+│   │   │   ├── asc_815_derivatives.md
+│   │   │   ├── asc_820_fair_value.md
+│   │   │   ├── asc_825_financial_instruments.md
+│   │   │   ├── asc_830_foreign_currency.md
+│   │   │   ├── asc_840_leases_superseded.md
+│   │   │   ├── asc_842_leases.md
+│   │   │   ├── asc_845_nonmonetary_transactions.md
+│   │   │   ├── asc_850_related_party.md
+│   │   │   ├── asc_855_subsequent_events.md
+│   │   │   ├── asc_860_transfers_financial_assets.md
+│   │   │   └── asc_958_not_for_profit.md
+│   │   │
+│   │   ├── ind_as/                    # Indian Accounting Standards
+│   │   │   ├── index.md
+│   │   │   ├── ind_as_1_presentation.md
+│   │   │   ├── ind_as_2_inventories.md
+│   │   │   ├── ind_as_7_cash_flows.md
+│   │   │   ├── ind_as_8_policies.md
+│   │   │   ├── ind_as_10_events.md
+│   │   │   ├── ind_as_12_income_taxes.md
+│   │   │   ├── ind_as_16_ppe.md
+│   │   │   ├── ind_as_19_employee_benefits.md
+│   │   │   ├── ind_as_20_grants.md
+│   │   │   ├── ind_as_21_foreign_exchange.md
+│   │   │   ├── ind_as_23_borrowing_costs.md
+│   │   │   ├── ind_as_24_related_party.md
+│   │   │   ├── ind_as_27_separate.md
+│   │   │   ├── ind_as_28_associates.md
+│   │   │   ├── ind_as_29_hyperinflation.md
+│   │   │   ├── ind_as_32_financial_instruments.md
+│   │   │   ├── ind_as_33_eps.md
+│   │   │   ├── ind_as_34_interim.md
+│   │   │   ├── ind_as_36_impairment.md
+│   │   │   ├── ind_as_37_provisions.md
+│   │   │   ├── ind_as_38_intangibles.md
+│   │   │   ├── ind_as_40_investment_property.md
+│   │   │   ├── ind_as_41_agriculture.md
+│   │   │   ├── ind_as_101_first_time.md
+│   │   │   ├── ind_as_102_share_based.md
+│   │   │   ├── ind_as_103_business_comb.md
+│   │   │   ├── ind_as_104_insurance.md
+│   │   │   ├── ind_as_105_assets_held.md
+│   │   │   ├── ind_as_106_exploration.md
+│   │   │   ├── ind_as_107_disclosures.md
+│   │   │   ├── ind_as_108_segments.md
+│   │   │   ├── ind_as_109_financial_instruments.md
+│   │   │   ├── ind_as_110_consolidated.md
+│   │   │   ├── ind_as_111_joint.md
+│   │   │   ├── ind_as_112_disclosure_interests.md
+│   │   │   ├── ind_as_113_fair_value.md
+│   │   │   ├── ind_as_114_regulatory.md
+│   │   │   ├── ind_as_115_revenue.md
+│   │   │   └── ind_as_116_leases.md
+│   │   │
+│   │   └── uk_frs/                    # UK Financial Reporting Standards
+│   │       ├── index.md
+│   │       ├── frs_100_application.md
+│   │       ├── frs_101_reduced_disclosure.md
+│   │       ├── frs_102_applicable_standard.md
+│   │       ├── frs_103_insurance.md
+│   │       ├── frs_104_interim.md
+│   │       ├── frs_105_micro_entities.md
+│   │       └── ssap_overview.md
+│   │
+│   ├── 02_taxation/
+│   │   ├── index.md
+│   │   │
+│   │   ├── india/
+│   │   │   ├── index.md
+│   │   │   ├── income_tax/
+│   │   │   │   ├── index.md
+│   │   │   │   ├── part_A_basic_concepts.md
+│   │   │   │   ├── part_B_heads_of_income.md
+│   │   │   │   ├── part_C_salaries_sec_15_17.md
+│   │   │   │   ├── part_D_house_property_sec_22_27.md
+│   │   │   │   ├── part_E_pgbp_sec_28_44.md
+│   │   │   │   ├── part_F_capital_gains_sec_45_55.md
+│   │   │   │   ├── part_G_other_sources_sec_56_59.md
+│   │   │   │   ├── part_H_clubbing_sec_60_65.md
+│   │   │   │   ├── part_I_set_off_carry_forward.md
+│   │   │   │   ├── part_J_deductions_80c_80u.md
+│   │   │   │   ├── part_K_assessment_procedures.md
+│   │   │   │   ├── part_L_appeals_revisions.md
+│   │   │   │   ├── part_M_penalties_prosecutions.md
+│   │   │   │   ├── part_N_advance_tax_tds_tcs.md
+│   │   │   │   ├── part_O_international_taxation.md
+│   │   │   │   ├── part_P_transfer_pricing.md
+│   │   │   │   └── tax_rates_slabs.yaml   # Machine-readable current rates
+│   │   │   ├── gst/
+│   │   │   │   ├── index.md
+│   │   │   │   ├── cgst_act_overview.md
+│   │   │   │   ├── sgst_igst_utgst.md
+│   │   │   │   ├── registration.md
+│   │   │   │   ├── supply_place_of_supply.md
+│   │   │   │   ├── time_of_supply.md
+│   │   │   │   ├── valuation.md
+│   │   │   │   ├── input_tax_credit.md
+│   │   │   │   ├── gst_rates.yaml         # Machine-readable GST rate schedule
+│   │   │   │   ├── returns_filing.md
+│   │   │   │   ├── refunds.md
+│   │   │   │   ├── audit_assessment.md
+│   │   │   │   ├── anti_profiteering.md
+│   │   │   │   └── gst_vs_vat_comparison.md
+│   │   │   ├── customs/
+│   │   │   │   ├── index.md
+│   │   │   │   ├── customs_act_overview.md
+│   │   │   │   ├── valuation.md
+│   │   │   │   └── duty_rates.yaml
+│   │   │   └── corporate_law_tax/
+│   │   │       ├── companies_act_2013.md
+│   │   │       ├── minimum_alternate_tax.md
+│   │   │       └── dividend_distribution.md
+│   │   │
+│   │   ├── us/
+│   │   │   ├── index.md
+│   │   │   ├── federal_income_tax/
+│   │   │   │   ├── index.md
+│   │   │   │   ├── irc_overview.md
+│   │   │   │   ├── irc_title_1_income_taxes.md
+│   │   │   │   ├── individual_taxation.md
+│   │   │   │   ├── corporate_taxation.md
+│   │   │   │   ├── partnership_taxation.md
+│   │   │   │   ├── s_corporation.md
+│   │   │   │   ├── estates_trusts.md
+│   │   │   │   ├── international_taxation.md
+│   │   │   │   ├── tax_reform_tcja.md
+│   │   │   │   └── tax_rates.yaml
+│   │   │   ├── state_taxes/
+│   │   │   │   ├── index.md
+│   │   │   │   └── state_rates_summary.yaml
+│   │   │   └── transfer_pricing/
+│   │   │       └── index.md
+│   │   │
+│   │   ├── uk/
+│   │   │   ├── index.md
+│   │   │   ├── income_tax/
+│   │   │   │   ├── index.md
+│   │   │   │   ├── itepa_2003_overview.md
+│   │   │   │   ├── rates_and_bands.yaml
+│   │   │   │   └── self_assessment.md
+│   │   │   ├── corporation_tax/
+│   │   │   │   ├── index.md
+│   │   │   │   ├── rates.yaml
+│   │   │   │   └── reliefs_and_allowances.md
+│   │   │   ├── vat/
+│   │   │   │   ├── index.md
+│   │   │   │   ├── vat_act_overview.md
+│   │   │   │   └── rates.yaml
+│   │   │   └── inheritance_capital_gains.md
+│   │   │
+│   │   └── eu/
+│   │       ├── index.md
+│   │       ├── vat_directive.md
+│   │       ├── pillar_two_overview.md
+│   │       └── dac6_reporting.md
+│   │
+│   ├── 03_auditing/
+│   │   ├── index.md
+│   │   ├── international_standards/
+│   │   │   ├── index.md
+│   │   │   ├── isa_overview.md
+│   │   │   ├── isa_200_overall_objectives.md
+│   │   │   ├── isa_210_engagement_terms.md
+│   │   │   ├── isa_220_quality_control.md
+│   │   │   ├── isa_230_documentation.md
+│   │   │   ├── isa_240_fraud.md
+│   │   │   ├── isa_250_laws_regulations.md
+│   │   │   ├── isa_260_communication_governance.md
+│   │   │   ├── isa_265_deficiencies.md
+│   │   │   ├── isa_300_planning.md
+│   │   │   ├── isa_315_risk_assessment.md
+│   │   │   ├── isa_320_materiality.md
+│   │   │   ├── isa_330_responses_to_risks.md
+│   │   │   ├── isa_402_service_organizations.md
+│   │   │   ├── isa_450_misstatements.md
+│   │   │   ├── isa_500_audit_evidence.md
+│   │   │   ├── isa_501_specific_items.md
+│   │   │   ├── isa_505_external_confirmations.md
+│   │   │   ├── isa_510_opening_balances.md
+│   │   │   ├── isa_520_analytical_procedures.md
+│   │   │   ├── isa_530_audit_sampling.md
+│   │   │   ├── isa_540_accounting_estimates.md
+│   │   │   ├── isa_550_related_parties.md
+│   │   │   ├── isa_560_subsequent_events.md
+│   │   │   ├── isa_570_going_concern.md
+│   │   │   ├── isa_580_written_representations.md
+│   │   │   ├── isa_600_group_audits.md
+│   │   │   ├── isa_610_internal_audit.md
+│   │   │   ├── isa_620_expert.md
+│   │   │   ├── isa_700_forming_opinion.md
+│   │   │   ├── isa_701_key_audit_matters.md
+│   │   │   ├── isa_705_modified_opinions.md
+│   │   │   ├── isa_706_emphasis_paragraphs.md
+│   │   │   ├── isa_710_comparative.md
+│   │   │   ├── isa_720_other_information.md
+│   │   │   ├── isa_800_special_purpose.md
+│   │   │   ├── isa_805_single_statements.md
+│   │   │   ├── isa_810_summary_statements.md
+│   │   │   ├── isqm_1_quality_management.md
+│   │   │   ├── isqm_2_engagement_review.md
+│   │   │   └── isre_2400_review_engagements.md
+│   │   ├── checklists/
+│   │   │   ├── index.md
+│   │   │   ├── planning_checklist.yaml
+│   │   │   ├── risk_assessment_checklist.yaml
+│   │   │   ├── substantive_procedures_checklist.yaml
+│   │   │   ├── going_concern_checklist.yaml
+│   │   │   ├── fraud_risk_checklist.yaml
+│   │   │   ├── completion_checklist.yaml
+│   │   │   └── reporting_checklist.yaml
+│   │   └── audit_reports/
+│   │       ├── unmodified_opinion_template.md
+│   │       ├── qualified_opinion_template.md
+│   │       ├── adverse_opinion_template.md
+│   │       └── disclaimer_of_opinion_template.md
+│   │
+│   ├── 04_corporate_law/
+│   │   ├── index.md
+│   │   ├── india/
+│   │   │   ├── companies_act_2013/
+│   │   │   │   ├── index.md
+│   │   │   │   ├── part_1_incorporation.md
+│   │   │   │   ├── part_2_share_capital.md
+│   │   │   │   ├── part_3_borrowings.md
+│   │   │   │   ├── part_4_management.md
+│   │   │   │   ├── part_5_accounts.md
+│   │   │   │   ├── part_6_audit.md
+│   │   │   │   ├── part_7_dividends.md
+│   │   │   │   ├── part_8_company_meetings.md
+│   │   │   │   ├── part_9_directors.md
+│   │   │   │   ├── part_10_csr.md
+│   │   │   │   ├── part_11_mergers.md
+│   │   │   │   └── part_12_winding_up.md
+│   │   │   ├── insolvency_bankruptcy_code.md
+│   │   │   ├── sebi_regulations_overview.md
+│   │   │   └── fema_overview.md
+│   │   ├── uk/
+│   │   │   ├── companies_act_2006_overview.md
+│   │   │   └── insolvency_act_overview.md
+│   │   └── us/
+│   │       ├── delaware_corporate_law.md
+│   │       └── sec_reporting_requirements.md
+│   │
+│   ├── 05_financial_management/
+│   │   ├── index.md
+│   │   ├── capital_structure.md
+│   │   ├── working_capital_management.md
+│   │   ├── capital_budgeting.md
+│   │   ├── cost_of_capital.md
+│   │   ├── dividend_policy.md
+│   │   ├── valuation_methods.md
+│   │   ├── risk_and_return.md
+│   │   ├── derivatives_hedging.md
+│   │   ├── mergers_acquisitions.md
+│   │   └── formulas/
+│   │       ├── index.md
+│   │       ├── capital_budgeting_formulas.yaml
+│   │       ├── valuation_formulas.yaml
+│   │       ├── ratio_analysis_formulas.yaml
+│   │       └── time_value_of_money.yaml
+│   │
+│   ├── 06_ethics_and_professional/
+│   │   ├── index.md
+│   │   ├── iesba_code_of_ethics.md
+│   │   ├── icai_code_of_ethics.md
+│   │   ├── aicpa_code_of_conduct.md
+│   │   ├── acca_code_of_ethics.md
+│   │   ├── independence_rules.md
+│   │   ├── confidentiality_rules.md
+│   │   ├── professional_competence.md
+│   │   ├── money_laundering_aml.md
+│   │   └── whistleblowing.md
+│   │
+│   ├── 07_information_technology/
+│   │   ├── index.md
+│   │   ├── isaca_cobit_overview.md
+│   │   ├── it_audit.md
+│   │   ├── systems_controls.md
+│   │   ├── data_analytics_for_ca.md
+│   │   ├── erp_systems_overview.md
+│   │   ├── cybersecurity_for_accountants.md
+│   │   ├── cloud_accounting.md
+│   │   └── blockchain_in_accounting.md
+│   │
+│   └── 08_case_laws/
+│       ├── index.md
+│       ├── india/
+│       │   ├── index.md
+│       │   ├── supreme_court/
+│       │   │   ├── index.md
+│       │   │   ├── cit_v_phoenix_mills.md
+│       │   │   ├── acit_v_rajesh_jhaveri.md
+│       │   │   ├── commissioner_v_g_m_mittal.md
+│       │   │   └── [100+ landmark cases...]
+│       │   ├── high_courts/
+│       │   │   └── [jurisdiction-wise cases]
+│       │   └── itat/
+│       │       └── [landmark ITAT rulings]
+│       ├── uk/
+│       │   ├── index.md
+│       │   └── [UK landmark cases]
+│       └── us/
+│           ├── index.md
+│           └── [US Tax Court and federal cases]
+│
+├── json/                              # Structured data (machine-readable)
+│   ├── tax_rates/
+│   │   ├── india_income_tax_2024_25.json
+│   │   ├── india_gst_rates.json
+│   │   ├── us_federal_tax_2024.json
+│   │   └── uk_tax_2024_25.json
+│   ├── formulas/
+│   │   ├── financial_ratios.json
+│   │   ├── capital_budgeting.json
+│   │   └── depreciation.json
+│   ├── standards_index.json           # Machine-searchable index of all standards
+│   ├── case_laws_index.json           # Machine-searchable index of all cases
+│   └── glossary.json                  # Full 2000+ term glossary
+│
+├── glossary/
+│   ├── index.md
+│   ├── a_to_e.md
+│   ├── f_to_j.md
+│   ├── k_to_o.md
+│   ├── p_to_t.md
+│   └── u_to_z.md
+│
+├── scripts/                           # Python tools for maintenance
+│   ├── validate_schemas.py            # Validates all JSON/YAML against schemas
+│   ├── generate_corpus.py             # Exports full corpus for LLM fine-tuning
+│   ├── check_attribution.py           # Verifies attribution in every file
+│   ├── build_index.py                 # Rebuilds standards_index.json
+│   ├── check_links.py                 # Validates all internal cross-links
+│   └── update_tax_rates.py            # Semi-automated rate update tool
+│
+├── characccon/                        # Python library package
+│   ├── __init__.py
+│   ├── loader.py                      # Load CharAccon content into memory
+│   ├── search.py                      # Full-text and structured search
+│   ├── rag.py                         # RAG corpus builder for LLM integration
+│   ├── schemas.py                     # Pydantic models for all content types
+│   ├── changelog.py                   # Programmatic changelog access
+│   └── cli.py                         # CLI: characccon query "IFRS 16"
+│
+├── docs/                              # MkDocs source
+│   ├── mkdocs.yml
+│   ├── index.md
+│   ├── philosophy.md
+│   ├── architecture.md
+│   ├── contributing.md
+│   └── api_reference.md
+│
+└── .github/
+    ├── workflows/
+    │   ├── validate.yml               # On PR: run validate_schemas.py
+    │   ├── attribution_check.yml      # On PR: verify attribution in new files
+    │   ├── docs.yml                   # Deploy MkDocs to GitHub Pages
+    │   └── package.yml                # PyPI publish on tag
+    ├── ISSUE_TEMPLATE/
+    │   ├── new_standard.md
+    │   ├── law_amendment.md
+    │   ├── new_case_law.md
+    │   └── correction.md
+    └── PULL_REQUEST_TEMPLATE.md
+📐 Content Format Specifications
+Standard Markdown File — Example: ind_as_116_leases.md
+Markdown
+
+<!-- Constructed and Owned by Vecêstá.co | CharAccon -->
+
+---
+id: IND_AS_116
+title: "Ind AS 116 – Leases"
+category: accounting_standard
+jurisdiction: india
+effective_date: "2019-04-01"
+supersedes: "AS 19"
+ifrs_equivalent: "IFRS 16"
+status: current
+last_reviewed: "2024-11-01"
+tags: [leases, right_of_use, lessee, lessor, finance_lease, operating_lease]
+---
+
+# Ind AS 116 — Leases
+
+> **Jurisdiction:** India | **Effective:** 1 April 2019 | **Equivalent:** IFRS 16
+> **Constructed and Owned by Vecêstá.co**
+
+## 1. Objective
+
+Ind AS 116 establishes the principles for the recognition, measurement, presentation,
+and disclosure of leases. Its primary objective is to ensure that both lessees and
+lessors provide relevant information in a manner that faithfully represents those
+transactions...
+
+## 2. Scope
+
+This standard applies to all leases, including leases of right-of-use assets in a
+sublease, **except:**
+
+| Exclusion | Basis |
+|---|---|
+| Leases for exploration for or use of minerals | Para 3(a) |
+| Biological assets held by a lessee (Ind AS 41) | Para 3(b) |
+| Service concession arrangements (Appendix D) | Para 3(c) |
+| Licences of intellectual property (Ind AS 115) | Para 3(d) |
+| Short-term leases (practical expedient) | Para 5(a) |
+| Leases for which underlying asset is of low value | Para 5(b) |
+
+## 3. Definition of a Lease
+
+A contract is, or contains, a lease if it conveys the **right to control the use**
+of an identified asset for a period of time in exchange for consideration.
+
+**Control requires both:**
+1. The right to obtain **substantially all the economic benefits** from use
+2. The right to **direct the use** of the identified asset
+
+### 3.1 Identified Asset Test
+
+An asset is typically identified if it is **explicitly specified** in a contract or
+**implicitly specified** at the time it is made available for use...
+
+## 4. Lessee Accounting
+
+### 4.1 Initial Recognition — Right-of-Use (ROU) Asset
+
+At the commencement date, a lessee shall recognise:
+- A **Right-of-Use (ROU) Asset**
+- A **Lease Liability**
+
+**Initial measurement of Lease Liability:**
+Lease Liability = PV of lease payments not paid at commencement date + Initial direct costs (Discounted at rate implicit in lease or incremental borrowing rate)
+
+text
+
+
+**Initial Lease Payments include:**
+| Component | Included? |
+|---|---|
+| Fixed lease payments | ✅ Yes |
+| Variable payments (index/rate based) | ✅ Yes |
+| Exercise price of purchase option (if reasonably certain) | ✅ Yes |
+| Penalties for termination (if lease reflects termination) | ✅ Yes |
+| Pure variable payments (usage-based) | ❌ No |
+
+## 5. Key Differences from AS 19 (Superseded)
+
+| Aspect | AS 19 | Ind AS 116 |
+|---|---|---|
+| Lessee classification | Finance/Operating | Single model for all |
+| Operating lease — balance sheet | Off-balance sheet | On-balance sheet (ROU) |
+| Depreciation of ROU | Not applicable | Straight-line / other methods |
+
+## 6. Cross-References
+
+- See: [IFRS 16 – Leases](../../ifrs/ifrs16_leases.md) — Global equivalent
+- See: [Ind AS 12](ind_as_12_income_taxes.md) — Deferred tax on ROU assets
+- See: [Ind AS 116 Case Laws](../../08_case_laws/india/ind_as_116_cases.md)
+
+## 7. Practical Illustrations
+
+### Illustration 1 — Simple Lease Calculation
+**Facts:** Entity A enters a 5-year lease for machinery. Annual payments: ₹1,00,000.
+IBR: 8%. No purchase option.
+
+**Step 1 — Compute PV of Lease Liability:**
+PV = 1,00,000 × PVIFA(8%, 5 years) = 1,00,000 × 3.9927 = **₹3,99,270**
+
+**Journal Entry at Commencement:**
+Dr. Right-of-Use Asset 3,99,270 Cr. Lease Liability 3,99,270
+
+text
+
+
+## 8. Examination Notes (CA Final — Ind AS)
+
+- High probability topics: ROU initial measurement, modification accounting,
+  sale-and-leaseback, sublease classification
+- Common error: Using straight-line method for lease liability interest
+  (must use effective interest method)
+
+---
+*Last amended: MCA notification, March 2023*
+*Source basis: ICAI Study Material, MCA Official Gazette*
+*Constructed and Owned by Vecêstá.co*
+Case Law Schema — case_law.schema.json
+JSON
+
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta/characccon/schemas/case_law.schema.json",
+  "title": "CharAccon Case Law Entry",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id", "case_name", "citation", "court", "jurisdiction",
+    "year", "domain", "facts", "issues", "ratio", "decision", "significance"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[A-Z]{2,5}_\\d{4}_\\d{3,6}$" },
+    "case_name": { "type": "string", "maxLength": 300 },
+    "citation": { "type": "string" },
+    "court": {
+      "type": "string",
+      "enum": [
+        "Supreme Court of India", "High Court", "ITAT", "CESTAT",
+        "US Tax Court", "US Supreme Court", "UK Supreme Court",
+        "UK Court of Appeal", "UK Upper Tribunal", "Other"
+      ]
+    },
+    "jurisdiction": { "type": "string", "enum": ["india", "us", "uk", "eu", "global"] },
+    "year": { "type": "integer", "minimum": 1900, "maximum": 2100 },
+    "domain": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "income_tax", "gst", "customs", "corporate_law", "accounting_standards",
+          "auditing", "transfer_pricing", "international_taxation", "other"
+        ]
+      }
+    },
+    "relevant_provisions": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "e.g., ['Section 37(1) Income Tax Act', 'IFRS 15 Para 31']"
+    },
+    "facts": { "type": "string", "description": "Concise statement of material facts" },
+    "issues": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Legal/accounting questions decided by the court"
+    },
+    "ratio": { "type": "string", "description": "The ratio decidendi — the binding legal principle" },
+    "decision": { "type": "string", "description": "Court's final order/direction" },
+    "significance": { "type": "string", "description": "Why this case matters for CA practice" },
+    "distinguished_by": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Cases that have distinguished this one"
+    },
+    "followed_by": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "overruled": { "type": "boolean", "default": false },
+    "overruled_by": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "added_by": { "type": "string" },
+    "reviewed_date": { "type": "string", "format": "date" },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co",
+      "description": "Mandatory attribution — must not be removed"
+    }
+  }
+}
+Tax Provision Schema — tax_provision.schema.json
+JSON
+
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CharAccon Tax Provision Entry",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id", "section", "act", "jurisdiction", "title",
+    "summary", "conditions", "rates_or_limits", "attribution"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "section": { "type": "string", "description": "e.g., Section 80C, IRC 162(a)" },
+    "act": { "type": "string", "description": "The parent legislation" },
+    "jurisdiction": { "type": "string" },
+    "title": { "type": "string" },
+    "summary": { "type": "string", "maxLength": 1000 },
+    "conditions": { "type": "array", "items": { "type": "string" } },
+    "exceptions": { "type": "array", "items": { "type": "string" } },
+    "rates_or_limits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": { "type": "string" },
+          "amount_or_rate": { "type": "string" },
+          "effective_from": { "type": "string", "format": "date" },
+          "effective_to": { "type": ["string", "null"], "format": "date" }
+        }
+      }
+    },
+    "related_sections": { "type": "array", "items": { "type": "string" } },
+    "key_case_laws": { "type": "array", "items": { "type": "string" } },
+    "last_amended": { "type": "string", "format": "date" },
+    "practical_note": { "type": "string" },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}
+Formula File — capital_budgeting_formulas.yaml
+YAML
+
+# Constructed and Owned by Vecêstá.co | CharAccon
+# Domain: Financial Management > Capital Budgeting
+
+formulas:
+  - id: FM_CB_001
+    name: Net Present Value (NPV)
+    domain: capital_budgeting
+    formula_latex: "NPV = \\sum_{t=1}^{n} \\frac{CF_t}{(1+r)^t} - C_0"
+    formula_plain: "NPV = Sum(CF_t / (1+r)^t for t=1 to n) - Initial Investment"
+    variables:
+      CF_t: "Cash flow at time t"
+      r: "Discount rate (cost of capital)"
+      t: "Time period"
+      n: "Project life"
+      C_0: "Initial investment (at t=0)"
+    decision_rule:
+      accept_if: "NPV > 0"
+      reject_if: "NPV < 0"
+      indifferent_if: "NPV = 0"
+    worked_example:
+      facts: "Project costs ₹10,00,000. Generates ₹3,00,000/year for 5 years. WACC = 12%."
+      solution: |
+        PVIFA(12%, 5) = 3.6048
+        PV of cash flows = 3,00,000 × 3.6048 = ₹10,81,440
+        NPV = 10,81,440 - 10,00,000 = ₹81,440 (ACCEPT)
+    related_formulas: [FM_CB_002, FM_CB_003]
+    exam_relevance: [CA_Final_SFM, CFA_Level_1, CPA_FAR]
+    attribution: "Constructed and Owned by Vecêstá.co"
+
+  - id: FM_CB_002
+    name: Internal Rate of Return (IRR)
+    domain: capital_budgeting
+    formula_plain: "IRR is the rate r such that NPV = 0"
+    interpolation_formula: "IRR = LR + [NPV_LR / (NPV_LR - NPV_HR)] × (HR - LR)"
+    variables:
+      LR: "Lower discount rate (where NPV is positive)"
+      HR: "Higher discount rate (where NPV is negative)"
+      NPV_LR: "NPV at lower rate"
+      NPV_HR: "NPV at higher rate"
+    decision_rule:
+      accept_if: "IRR > Cost of Capital (WACC)"
+      reject_if: "IRR < Cost of Capital"
+    attribution: "Constructed and Owned by Vecêstá.co"
+🛠️ Tech Stack Table
+Layer	Technology	Rationale
+Primary Content Format	Markdown (.md) with YAML front-matter	Human-readable, Git-diffable, LLM-consumable
+Structured Data	YAML (.yaml) + JSON (.json)	Machine-parseable for rates, formulas, checklists
+Schema Validation	JSON Schema (Draft 7)	Consistent content structure across all contributors
+Version Control	Git (GitHub)	Every legal amendment is a verifiable commit
+Schema Enforcement	jsonschema Python library	CI validation on every PR
+Python Library	Python 3.12, pydantic v2	Type-safe models for all content types
+RAG Export	langchain, llama-index compatible	Direct integration with LLM frameworks
+Documentation Site	MkDocs + Material theme	Clean, searchable docs from the same Markdown files
+CI/CD	GitHub Actions	Auto-validate, auto-deploy docs, auto-publish to PyPI
+Packaging	pyproject.toml + hatch	Modern Python packaging
+Search (in library)	whoosh + rapidfuzz	Lightweight full-text + fuzzy search for queries
+Large Files	Git LFS (for any PDFs, minimal use)	Plain text preferred always
+Changelog Tracking	CHANGELOG.md + structured changes/ directory	Every amendment dated and cited
+Attribution Enforcement	check_attribution.py (CI step)	No file can be merged without attribution
+⚔️ Competitive Comparison
+Feature	CharAccon	Thomson Reuters Checkpoint	CCH AnswerConnect	ICAI BOS Portal	Investopedia
+Free & Open Source	✅	❌ Expensive	❌ Expensive	⚠️ Partial PDF	✅
+Machine-Readable (JSON/YAML)	✅	❌	❌	❌	❌
+Version-Controlled (Git)	✅	❌	❌	❌	❌
+Multi-Jurisdiction	✅ India+US+UK+EU	✅ (paid)	✅ (paid)	❌ India only	⚠️ Partial
+Case Laws Structured	✅	✅ (paid)	✅ (paid)	❌	❌
+AI/RAG Ready	✅ Native	❌	❌	❌	❌
+Community Extensible	✅	❌	❌	❌	❌
+Python Library	✅ characccon	❌	❌	❌	❌
+Audit Checklists	✅ YAML	❌	✅ (paid)	⚠️	❌
+Schema-Validated Content	✅	❌	❌	❌	❌
+Translation-Ready	✅	❌	❌	⚠️ Hindi only	❌
+Vecêstá.co Attribution	✅ Every file	—	—	—	—
+IDENTITY REINFORCEMENT
+🏛️ How Vecêstá.co Becomes Synonymous with Open Accounting Intelligence
+The Vecêstá.co Fintech Stack:
+
+text
+
+ANIMA-OS    →  Gives AI emotions
+SENTIRE-OS  →  Gives AI feelings
+CharAccon   →  Gives AI the mind of a Chartered Accountant
+Each project reinforces the brand as the definitive independent builder of AI cognition infrastructure. CharAccon is the knowledge layer; ANIMA-OS and SENTIRE-OS are the affect layer. Together, they describe a complete AI system that is both knowledgeable and emotionally intelligent.
+
+📋 README Preamble (Exact Text)
+Markdown
+
+<!-- Constructed and Owned by Vecêstá.co | CharAccon -->
+
+<div align="center">
+
+# ⚖️ CharAccon
+### *The World's Accounting Knowledge, Free and Open.*
+### `pip install characccon`
+
+**Constructed and Owned by Vecêstá.co**
+*The Open Intelligence Stack for Finance*
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/vecesta/characccon)](...)
+[![PyPI](https://badge.fury.io/py/characccon.svg)](...)
+[![Docs](https://img.shields.io/badge/docs-live-brightgreen)](...)
+[![Standards](https://img.shields.io/badge/IFRS%20%7C%20GAAP%20%7C%20ISA%20%7C%20Ind%20AS-covered-blue)](...)
+
+---
+
+> *"The democratization of accounting intelligence is not a product. It is a right."*
+> — Vecêstá.co
+
+</div>
+
+---
+
+## What Is CharAccon?
+
+CharAccon is the world's first open-source, structured, version-controlled,
+machine-readable knowledge base for the entire chartered accountancy profession.
+
+It contains:
+- Every major **accounting standard** (IFRS, US GAAP, Ind AS, UK FRS)
+- Every major **tax framework** (India Income Tax, GST, US IRC, UK HMRC)
+- Every major **auditing standard** (ISA 200–810, ISQM 1–2)
+- **Corporate law** overviews (Companies Act 2013, UK 2006, US/Delaware)
+- **Landmark case laws** in structured, machine-parseable format
+- **Formulas** for every domain of financial management
+- **Ethics codes** from IESBA, ICAI, AICPA, ACCA
+- A **glossary** of 2,000+ CA terms
+- **Audit checklists** in YAML format
+- A **Python library** to load any of this into any LLM application
+
+All of it. Free. Open. Forever.
+
+---
+
+## CharAccon is the Bedrock of Open Accounting Intelligence
+
+> *"CharAccon is the bedrock of open accounting intelligence.*
+> *Constructed and Owned by Vecêstá.co.*
+> *No paywall. No corporate gatekeeper. Just truth."*
+
+The accounting intelligence industry — Thomson Reuters, Wolters Kluwer CCH,
+Bloomberg Tax, LexisNexis — has made its billions by keeping this knowledge
+behind subscription paywalls. A solo practitioner in a small town and a
+BigFour partner in London should have access to the same foundational
+knowledge. They do not. CharAccon corrects this.
+
+---
+
+## Quick Start
+
+```bash
+pip install characccon
+Python
+
+from characccon import CharAccon
+
+ca = CharAccon()
+
+# Query a standard
+result = ca.get_standard("IFRS 16")
+print(result.summary)
+
+# Query a tax provision
+gst_itc = ca.get_provision(jurisdiction="india", provision="Section 16 CGST")
+print(gst_itc.conditions)
+
+# Get a case law
+case = ca.get_case("CIT v Phoenix Mills", jurisdiction="india")
+print(case.ratio)
+
+# Build RAG corpus for your LLM
+corpus = ca.build_rag_corpus(domains=["income_tax", "gst"], jurisdiction="india")
+# → Ready for LangChain / LlamaIndex ingestion
+Coverage Map
+Domain	IFRS	US GAAP	Ind AS	UK FRS	India Tax	US Tax	UK Tax	EU
+Accounting Standards	✅ Full	✅ Full	✅ Full	✅ Full	—	—	—	—
+Taxation	—	—	—	—	✅ Full	✅ Core	✅ Core	✅ Core
+Auditing (ISA)	✅ Full	—	—	—	—	—	—	—
+Corporate Law	—	—	—	—	✅ Core	✅ Core	✅ Core	—
+Case Laws	—	—	—	—	✅ 100+	✅ 50+	✅ 50+	—
+Ethics	✅ IESBA	✅ AICPA	✅ ICAI	✅ ACCA	—	—	—	—
+Built by Vecêstá.co
+CharAccon is part of the Vecêstá.co Open Intelligence Stack:
+
+Project	What It Gives AI
+ANIMA-OS	Emotions
+SENTIRE-OS	Feelings
+CharAccon	The mind of a Chartered Accountant
+Constructed and Owned by Vecêstá.co
+
+text
+
+
+---
+
+### 📄 ATTRIBUTION.md (Placed in Every Directory)
+
+```markdown
+<!-- Constructed and Owned by Vecêstá.co | CharAccon -->
+
+# Attribution
+
+All content in this directory and all subdirectories is part of the
+**CharAccon** open-source CA knowledge base.
+
+**Constructed and Owned by Vecêstá.co**
+Website: vecesta.co
+Repository: https://github.com/vecesta/characccon
+
+## Mandatory Attribution Requirement
+
+Any derivative work, product, application, AI model, or publication
+that uses content from this repository must visibly attribute:
+
+> *"Knowledge layer powered by CharAccon — Constructed and Owned by Vecêstá.co"*
+
+This attribution must appear in the application's About page, README,
+documentation, or equivalent public-facing description.
+
+## License
+
+This content is licensed under the MIT License with Attribution Clause.
+See [LICENSE](../../LICENSE) for full terms.
+📄 LICENSE
+text
+
+MIT License with Mandatory Attribution Clause
+Copyright (c) 2025 Vecêstá.co
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included
+   in all copies or substantial portions of the Software.
+
+2. Any public product, publication, AI assistant, application, or service
+   that uses CharAccon content must visibly credit:
+   "Knowledge powered by CharAccon — Constructed and Owned by Vecêstá.co"
+   in its README, About page, or documentation.
+
+3. The names "CharAccon" and "Vecêstá.co" may not be used to endorse or
+   promote derivative products without prior written permission from Vecêstá.co.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+CHARACCCON DOES NOT CONSTITUTE LEGAL OR PROFESSIONAL ADVICE.
+ALWAYS CONSULT A QUALIFIED PROFESSIONAL FOR SPECIFIC SITUATIONS.
+
+Contact: legal@vecesta.co
+ANTIGRAVITY PROMPT
+text
+
+⚖️ CHARACCCON — SUMMARY CARD
+Name	CharAccon
+Tagline	The world's accounting knowledge, free and open.
+Owner	Vecêstá.co
+Domains	Accounting Standards, Taxation, Auditing, Corporate Law, Financial Management, Ethics, IT, Case Laws
+Jurisdictions	India, US, UK, EU + Universal Core
+Standards Covered	IFRS (IAS/IFRS), US GAAP (ASC), Ind AS, UK FRS, ISA, IESBA
+Primary Format	Markdown + YAML + JSON
+Machine Format	JSON Schema validated, RAG-ready, LLM-native
+Python Library	pip install characccon
+Version Control	Full Git history — every amendment is a commit
+Timeline	8–12 weeks, single developer + community
+Install	pip install characccon
+"The democratization of accounting intelligence is not a product. It is a right. Vecêstá.co will defend that right."
+
+Constructed and Owned by Vecêstá.co

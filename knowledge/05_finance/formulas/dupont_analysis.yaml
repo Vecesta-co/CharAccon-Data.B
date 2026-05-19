@@ -1,0 +1,16 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+id: FIN_FORMULA_004
+name: "DuPont Analysis (3-Step)"
+domain: "ratio_analysis"
+formula_latex: "ROE = \\left( \\frac{Net\\ Income}{Sales} \\right) \\times \\left( \\frac{Sales}{Total\\ Assets} \\right) \\times \\left( \\frac{Total\\ Assets}{Shareholders'\\ Equity} \\right)"
+formula_plain: "Return on Equity = Profit Margin * Asset Turnover * Equity Multiplier"
+variables:
+  Profit Margin: "Net Income / Sales (Measures operating efficiency)"
+  Asset Turnover: "Sales / Total Assets (Measures asset use efficiency)"
+  Equity Multiplier: "Total Assets / Shareholders' Equity (Measures financial leverage)"
+worked_example:
+  facts: "Net Income = $10m, Sales = $100m, Total Assets = $50m, Equity = $20m"
+  solution: "Profit Margin = 10%, Asset Turnover = 2.0, Equity Multiplier = 2.5. ROE = 10% * 2.0 * 2.5 = 50%"
+caution_notes: "Relies on accounting data which can be manipulated. A high ROE driven solely by high leverage (Equity Multiplier) indicates high risk."
+attribution: "Constructed and Owned by Vecêstá.co"

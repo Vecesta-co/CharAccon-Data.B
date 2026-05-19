@@ -1,0 +1,54 @@
+{
+  "_attribution": "Constructed and Owned by Vecêstá.co | CharAccon",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vecesta/characccon/schemas/case_law.schema.json",
+  "title": "CharAccon Case Law Entry",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id", "case_name", "citation", "court", "jurisdiction",
+    "year", "domain", "facts", "issues", "ratio", "decision", "significance", "attribution"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[A-Z0-9_]{5,50}$" },
+    "case_name": { "type": "string", "maxLength": 300 },
+    "citation": { "type": "string" },
+    "court": {
+      "type": "string",
+      "enum": [
+        "Supreme Court of India", "High Court", "ITAT", "CESTAT",
+        "US Tax Court", "US Supreme Court", "UK Supreme Court",
+        "UK Court of Appeal", "UK Upper Tribunal", "Other"
+      ]
+    },
+    "jurisdiction": { "type": "string", "enum": ["india", "us", "uk", "eu", "global"] },
+    "year": { "type": "integer", "minimum": 1900, "maximum": 2100 },
+    "domain": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "income_tax", "gst", "customs", "corporate_law", "accounting_standards",
+          "auditing", "transfer_pricing", "international_taxation", "other"
+        ]
+      }
+    },
+    "relevant_provisions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "facts": { "type": "string" },
+    "issues": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "ratio": { "type": "string" },
+    "decision": { "type": "string" },
+    "significance": { "type": "string" },
+    "later_developments": { "type": "string" },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

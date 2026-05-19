@@ -1,0 +1,57 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+id: AUD_CHK_COMP_001
+title: "Engagement Completion Procedures Checklist"
+domain: auditing
+attribution: "Constructed and Owned by Vecêstá.co"
+
+items:
+  - item: "Ensure all audit workpapers are completed, reviewed, and signed off."
+    rationale: "Documentation standard."
+    response_options: ["Yes", "No"]
+    isa_reference: "ISA 230"
+
+  - item: "Perform final analytical procedures to ensure overall consistency."
+    rationale: "Required by ISA 520."
+    response_options: ["Performed", "N/A"]
+    isa_reference: "ISA 520"
+
+  - item: "Obtain all required management representations (Management Representation Letter)."
+    rationale: "ISA 580 requirement."
+    response_options: ["Obtained", "Not Obtained"]
+    isa_reference: "ISA 580"
+
+  - item: "Evaluate the effect of uncorrected misstatements on the financial statements."
+    rationale: "ISA 450 requirement."
+    response_options: ["Evaluated", "N/A"]
+    isa_reference: "ISA 450"
+
+  - item: "Confirm that uncorrected misstatements are not material, individually or in aggregate."
+    rationale: "Supports the audit opinion."
+    response_options: ["Confirmed", "N/A"]
+    isa_reference: "ISA 450"
+
+  - item: "Review subsequent events up to the date of the auditor's report."
+    rationale: "ISA 560 requirement."
+    response_options: ["Reviewed", "N/A"]
+    isa_reference: "ISA 560"
+
+  - item: "Perform Engagement Quality Control Review (EQCR) if required."
+    rationale: "ISQM 2 requirement."
+    response_options: ["Yes", "No", "N/A"]
+    isa_reference: "ISQM 2"
+
+  - item: "Communicate significant findings and internal control deficiencies to TCWG."
+    rationale: "ISA 260 and ISA 265."
+    response_options: ["Communicated", "N/A"]
+    isa_reference: "ISA 260"
+
+  - item: "Verify the final version of the financial statements for clerical accuracy."
+    rationale: "Final quality check."
+    response_options: ["Verified", "N/A"]
+    isa_reference: "General Practice"
+
+  - item: "Ensure the audit report date is not earlier than the date evidence was obtained."
+    rationale: "ISA 700 requirement."
+    response_options: ["Yes", "No"]
+    isa_reference: "ISA 700"

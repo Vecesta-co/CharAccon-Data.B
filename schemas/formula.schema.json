@@ -1,0 +1,45 @@
+{
+  "_attribution": "Constructed and Owned by Vecêstá.co | CharAccon",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CharAccon Formula Entry",
+  "description": "Constructed and Owned by Vecêstá.co",
+  "type": "object",
+  "required": [
+    "id", "name", "domain", "formula_plain", "variables", "attribution"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "domain": { "type": "string" },
+    "formula_latex": { "type": "string" },
+    "formula_plain": { "type": "string" },
+    "variables": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "decision_rule": {
+      "type": "object",
+      "properties": {
+        "accept_if": { "type": "string" },
+        "reject_if": { "type": "string" },
+        "indifferent_if": { "type": "string" }
+      }
+    },
+    "worked_example": {
+      "type": "object",
+      "properties": {
+        "facts": { "type": "string" },
+        "solution": { "type": "string" }
+      }
+    },
+    "python_implementation": {
+      "type": "string",
+      "description": "Python function implementing the formula for agentic execution."
+    },
+    "caution_notes": { "type": "string" },
+    "attribution": {
+      "type": "string",
+      "const": "Constructed and Owned by Vecêstá.co"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+id: FIN_FORMULA_005
+name: "Black-Scholes Option Pricing Model"
+domain: "valuation"
+formula_latex: "C = S_0 N(d_1) - X e^{-rT} N(d_2)"
+formula_plain: "Call Option Price = [Current Stock Price * N(d1)] - [Strike Price * e^(-rT) * N(d2)]"
+variables:
+  C: "Call option price"
+  S_0: "Current stock price"
+  X: "Strike price"
+  r: "Risk-free interest rate"
+  T: "Time to expiration (in years)"
+  N(): "Cumulative standard normal distribution function"
+  d_1: "[ln(S_0/X) + (r + (sigma^2)/2)T] / [sigma * sqrt(T)]"
+  d_2: "d_1 - sigma * sqrt(T)"
+  sigma: "Volatility of the underlying asset"
+caution_notes: "Assumes European options (can only be exercised at expiration), constant volatility, and no dividends."
+attribution: "Constructed and Owned by Vecêstá.co"

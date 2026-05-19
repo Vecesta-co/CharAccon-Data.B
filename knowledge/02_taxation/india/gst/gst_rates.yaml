@@ -1,0 +1,35 @@
+# Constructed and Owned by Vecêstá.co | CharAccon
+
+gst_rates:
+  - rate: 0
+    categories: ["Fresh fruits and vegetables", "Milk", "Curd", "Natural honey", "Eggs", "Unbranded flour/rice", "Salt", "Books", "Judicial papers"]
+    description: "Essential goods / Nil rated"
+
+  - rate: 5
+    categories: ["Packaged food items", "Tea", "Coffee", "Sugar", "Spices", "Edible oils", "Life-saving drugs", "Apparel below ₹1000", "Footwear below ₹1000", "Economy class air travel", "Transport of goods"]
+    description: "Commonly used items"
+
+  - rate: 12
+    categories: ["Butter", "Cheese", "Ghee", "Fruit juices", "Mobiles", "Business class air travel", "Non-AC restaurants", "Construction of buildings"]
+    description: "Standard rate (lower)"
+
+  - rate: 18
+    categories: ["Hair oil", "Toothpaste", "Soap", "Ice cream", "Steel products", "Capital goods", "Telecom services", "IT services", "Banking services", "AC restaurants"]
+    description: "Standard rate (higher) - applies to most items"
+
+  - rate: 28
+    categories: ["Luxury cars", "Tobacco and tobacco products", "Aerated water", "Cigarettes", "Betting/Gambling"]
+    description: "Sin goods and luxury items"
+
+compensation_cess:
+  items: ["Aerated drinks", "Cigarettes", "Luxury cars"]
+  rates: "Varies from 1% to 290%"
+
+exemptions:
+  - "Education services"
+  - "Health care services"
+  - "Residential dwelling for use as residence"
+  - "Interest on loans/deposits"
+
+effective_date: "2024-01-01"
+attribution: "Constructed and Owned by Vecêstá.co"

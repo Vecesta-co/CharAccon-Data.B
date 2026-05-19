@@ -1,0 +1,21 @@
+{
+  "_attribution": "Constructed and Owned by Vecêstá.co | CharAccon",
+  "domain_map": {
+    "01_accounting_standards": {
+      "links_to": ["02_taxation", "03_auditing", "08_case_laws"],
+      "description": "Financial reporting standards are the basis for tax computation and audit evidence."
+    },
+    "02_taxation": {
+      "links_to": ["01_accounting_standards", "04_corporate_law", "08_case_laws"],
+      "description": "Tax laws depend on accounting profit and corporate structure."
+    },
+    "03_auditing": {
+      "links_to": ["01_accounting_standards", "06_ethics"],
+      "description": "Audit procedures verify compliance with accounting and ethical standards."
+    },
+    "08_case_laws": {
+      "links_to": ["02_taxation", "04_corporate_law", "01_accounting_standards"],
+      "description": "Judicial rulings interpret the application of laws and standards."
+    }
+  }
+}
